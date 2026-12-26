@@ -1,0 +1,664 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm,enumitem}
+\usepackage[colorlinks,allcolors=blue,pdftitle={Real K-Polystability and Constant Scalar Curvature},pdfkeywords={K-polystability, test configuration, constant scalar curvature, filtration}]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\X}{\mathcal X}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\Sb}{\bar S}
+\newcommand{\LP}{\mathcal L_P}
+\DeclareMathOperator{\Fut}{Fut}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\pr}{pr}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\dist}{dist}
+\title{Real K-Polystability and Constant Scalar Curvature\\[.5em]
+\large An irrational slope in a two-dimensional moment polytope}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Motivated by Question 6.1 of Tian and Zhang, we construct a smooth polarized projective tenfold $(X,L)$ that is K-polystable for normal test configurations with relatively semiample real polarizations, although $c_1(L)$ contains no constant scalar curvature K\"ahler metric. We regard a semiample configuration as a product if its ample model is a product. The variety $X$ is a $\PP^1\times\PP^1$-bundle over a product of eight curves. Up to positive scaling and addition of affine functions, the associated weighted functional has a unique non-affine convex zero. Its crease has irrational slope. When the Futaki invariant vanishes, we show that the gradients on either side of the crease are integral in lattice coordinates and must therefore agree. Comparing the filtrations induced by different orders on the characters then identifies the ample model as a product.
+\end{abstract}
+
+\noindent\textbf{Key words and phrases.} K-polystability, constant scalar curvature, real polarization, filtration, projective bundle.
+
+\smallskip
+\noindent\textbf{2020 Mathematics Subject Classification.} Primary 53C55. Secondary 14L24, 32Q20.
+
+\setlength{\abovedisplayskip}{9pt plus 2pt minus 5pt}
+\setlength{\belowdisplayskip}{9pt plus 2pt minus 5pt}
+\section{Introduction}
+Let $X$ be a smooth projective manifold of dimension $n$ and $L$ an ample line bundle on $X$. We consider the relation between K-polystability and the existence of a constant scalar curvature K\"ahler (cscK) metric in $c_1(L)$ when test configurations are allowed to have real polarizations. Following Tian and Zhang \cite[\S2]{TZ}, we write
+\[
+ V=L^n,\qquad \Sb=\frac{n\,c_1(X)\cdot L^{n-1}}{V}.
+\]
+For a normal test configuration $(\X,\LL)$ with compactification $(\overline\X,\overline\LL)$ over $\PP^1$, the generalized Futaki invariant is
+\begin{equation}\label{eq:1.1}
+ \Fut(\X,\LL)=\frac1V\left(K_{\overline\X/\PP^1}\cdot\overline\LL^n+\frac{\Sb}{n+1}\overline\LL^{n+1}\right).
+\end{equation}
+A relatively semiample real class is a finite positive real linear combination of relatively semiample rational classes. Tian and Zhang \cite[Question 6.1]{TZ} ask whether $c_1(L)$ contains a cscK metric if \eqref{eq:1.1} is nonnegative for all normal test configurations with such polarizations and vanishes only for products. We work with the ample model of a semiample configuration, as explained below.
+
+\begin{theorem}\label{thm:1.1}
+There exists a smooth polarized projective tenfold $(X,L)$ with $\Aut^\circ(X,L)=(\CC^*)^2$ satisfying the following conditions.
+\begin{enumerate}[label=\textup{(\roman*)},topsep=3pt,itemsep=2pt,parsep=0pt]
+\item For every normal test configuration with relatively semiample real polarization, $\Fut(\X,\LL)\ge0$. Equality holds if and only if the ample model is a product.
+\item The class $c_1(L)$ contains no cscK metric.
+\end{enumerate}
+\end{theorem}
+
+We first explain the convention in (i). As in the birational setting of \cite[\S2.1]{TZ}, we pass to a model on which the polarization is relatively ample. Form the joint morphism defined by sufficiently divisible multiples of the semiample summands and take its Stein factorization. Each summand descends to the normal Stein factor, where their positive linear combination is relatively ample since the map to the joint image is finite. The contraction is an isomorphism away from the central fibre by ampleness of $L$. The action preserves the contracted curves, since a connected torus acts trivially on numerical divisor classes. It therefore preserves the connected fibres and descends to the ample model. The projection formula leaves \eqref{eq:1.1} unchanged.
+
+The distinction between a semiample configuration and its ample model matters even for the trivial configuration. Blowing up a point of its central fibre and pulling back the polarization leaves the Futaki invariant zero, although the resulting total space is no longer a product when $\dim X>0$.
+
+The construction rests on the distinction between the position of a crease and its direction. For Liu's fivefold \cite{Liu}, Tian and Zhang \cite[\S3]{TZ} find a zero at the irrational parameter $(3-\sqrt5)/2$. A real polarization can realize this position. In our example the only non-affine convex zero of the weighted functional, up to scaling and addition of affine functions, is
+\[
+ (x-\lambda y)_+,\qquad \lambda\notin\QQ,
+\]
+where $a_+=\max\{a,0\}$. Varying the constant terms of affine functions moves their common crease but does not change its direction. A nonzero difference of two integral gradients cannot be normal to the line $x=\lambda y$. The main point is to recover this integrality for an arbitrary test configuration, even when the two fibre scalings do not act on the total space.
+
+We adapt the planar argument of \cite[Lemma 4.2]{TZ} to identify the convex zeros. Ordering the characters of the fibre torus gives filtrations on the corresponding spaces of sections. We extend Liu's multiplication estimate \cite[Lemmas 4.9--4.11]{Liu} to pairs of spaces varying with the degree. When the Futaki invariant vanishes, the strict Chow inequality of Sz\'ekelyhidi \cite[Proposition 11]{Sz} rules out variation within each rational slice. Rounding the entries gives integrality, and comparing the different orders recovers the product action. Finally, rational approximations to the crease violate uniform stability modulo automorphisms, a necessary condition for a cscK metric \cite[Theorems 4.2 and 4.3]{Hisamoto}, \cite[Definition 2.3 and Theorem A]{Trusiani}.
+
+\section{Preliminaries}
+\subsection{The two leading coefficients for a real class}
+Let $Z=\overline\X$ be the compactification of the normal ample model. Choose a smooth equivariant common resolution
+\[
+ Z\xleftarrow{\mu}Y\xrightarrow{\nu}X\times\PP^1
+\]
+which is an isomorphism away from the fibre over $0$. Let $H=\nu^*\pr_1^*L$. We may represent the pullback of the polarization numerically by
+\begin{equation}\label{eq:2.1}
+ A=H+\sum_E d_E E,\qquad Y_0=\sum_E b_E E,\qquad b_E=\ord_E(t),
+\end{equation}
+where $E$ runs over the prime components of the central fibre and $t$ is the coordinate on $\mathbb A^1$. Indeed, the pushforward by $\nu$ is numerically $\pr_1^*L$ plus a multiple of a fibre, and the $\nu$-exceptional divisors lie over $0$. If the polarization is given in $\operatorname{Pic}(Z)\otimes\RR$ with its marking, we can take \eqref{eq:2.1} in $\operatorname{Pic}(Y)\otimes\RR$ as well. Indeed, $\mu^*\overline\LL-H$ restricts to zero off $Y_0$, so the localization sequence for divisors on the smooth variety $Y$, tensored with $\RR$, represents it by a real divisor supported on $Y_0$.
+
+ The projection formula and $\mu_*K_{Y/\PP^1}=K_{Z/\PP^1}$ as Weil cycles compute \eqref{eq:1.1} on $Y$, even if $K_Z$ is not $\QQ$-Cartier. Adding $cY_0$ translates the weights and leaves \eqref{eq:1.1} unchanged, since
+\[
+ K_{Y/\PP^1}\cdot A^{n-1}Y_0=K_X\cdot L^{n-1},\qquad nK_X\cdot L^{n-1}+\Sb V=0.
+\]
+Choose $c$ sufficiently large that the translated class on $Z$ is ample and each coefficient $d_E+cb_E$ is positive. We continue to write $\overline\LL,A,d_E$ for the translated data.
+
+For a nonzero section $s\in H^0(X,mL)$, define its entry in the increasing filtration by
+\begin{equation}\label{eq:2.2}
+ i(s)=\left\lceil\max_E\frac{-\ord_E(\nu^*s)-md_E}{b_E}\right\rceil.
+\end{equation}
+Here the section is pulled back from $X$. This is the least integer $j$ for which $t^js$ extends over $0$ for the divisor $mH+\sum_E\lfloor md_E\rfloor E$. The equality follows since $jb_E+\ord_E(\nu^*s)$ is integral. We set $i(0)=-\infty$ and write $\mathcal F_j H^0(X,mL)=\{s:i(s)\le j\}$. The valuation inequalities give
+\[
+ i(s+s')\le\max\{i(s),i(s')\},\qquad i(ss')\le i(s)+i(s').
+\]
+The entries of nonzero sections are nonpositive and bounded below by $-Cm$. For the latter inequality use the strict transform of $X\times\{0\}$, on which $\ord_E(\nu^*s)=0$. Write $i_\gamma$ for the entries of a basis adapted to $\mathcal F$ and $W(m)=\sum_\gamma i_\gamma$. These entries, counted with multiplicity, depend only on the filtration.
+
+\begin{lemma}\label{thm:2.1}
+The translation in \eqref{eq:2.1} can be chosen so that for every positive integer $l$ there is a sequence of degrees $m\in l\ZZ$ tending to infinity along which
+\begin{align}
+ W(m)&=-\frac{A^{n+1}}{(n+1)!}m^{n+1}+O(m^n),\label{eq:2.3}\\
+ W(m)&\le-\frac{A^{n+1}}{(n+1)!}m^{n+1}+\frac{K_{Y/\PP^1}\cdot A^n}{2n!}m^n+o(m^n).\label{eq:2.4}
+\end{align}
+\end{lemma}
+\begin{proof}
+Denote the coefficients before translation by $d_E'$. Choose $c$ as above outside the $\QQ$-span of $1$ and all $d_E'$, independently of $l$. Fix $l$. Every integral relation $l\sum_E k_E d_E'+lkc\in\ZZ$ has $k=0$. By Kronecker's theorem, the closure of the orbit of $l((d_E')_E,c)$ modulo one thus contains $\{0\}\times\RR/\ZZ$. For $\delta\downarrow0$ we can choose arbitrarily large $m\in l\ZZ$ such that each $md_E'$ is within $\delta^2$ of an integer and $\delta<\{mc\}<2\delta$. Since $d_E=d_E'+cb_E$, the fractional part of $md_E$ lies between $b_E\delta-\delta^2$ and $2b_E\delta+\delta^2$ for small $\delta$. Thus $\{md_E\}=o(1)$ simultaneously for all $E$. In particular,
+\[
+ D_m=mH+\sum_E\lfloor md_E\rfloor E=mA+o(1).
+\]
+Only this coefficientwise estimate requires passage to a subsequence. The integral filtration in \eqref{eq:2.2} is fixed in all degrees, even if some $b_E>1$. Each $E$ is invariant since the acting group is connected. The sections split into Laurent modes $t^js$ on the marked product. Regularity at infinity requires $j\le0$. Each basis vector of entry $i_\gamma$ therefore contributes the modes $i_\gamma\le j\le0$, giving
+\begin{equation}\label{eq:2.5}
+ h^0(Y,D_m)=\sum_\gamma(1-i_\gamma)=h^0(X,mL)-W(m).
+\end{equation}
+
+We may choose $Y$ so that there is an effective integral $\mu$-exceptional divisor $F$ with $-F$ relatively ample over $Z$. Indeed, first resolve $Z$ by blowups and then eliminate the indeterminacy of the map to the product by blowups on the smooth resolution. The centres have images of codimension at least two. At each step take a sufficiently large multiple of the pullback of the preceding divisor plus the new exceptional divisor. Replacing $F$ by a multiple gives $-F-K_Y$ relatively ample. If $\mu$ is an isomorphism take $F=0$. For a fixed sufficiently ample effective divisor $B$ we have, for large $m$,
+\[
+ D_m-F-K_Y>0,\qquad D_m+B-K_Y>0
+\]
+in the ample cone. Indeed, $-F-K_Y$ and $B-K_Y$ are $\mu$-ample. Adding a fixed sufficiently large multiple of $A\equiv\mu^*\overline\LL$ makes each ample. Openness absorbs the $o(1)$ error, and the remaining multiple of $A$ is nef. Kodaira vanishing gives
+\[
+ \chi(Y,D_m-F)\le h^0(Y,D_m)\le\chi(Y,D_m+B).
+\]
+Since $F\cdot A^n=0$, Riemann--Roch gives
+\begin{align*}
+ \chi(Y,D_m-F)&=\frac{(D_m-F)^{n+1}}{(n+1)!}-\frac{K_Y\cdot(D_m-F)^n}{2n!}+O(m^{n-1})\\
+ &=\frac{A^{n+1}}{(n+1)!}m^{n+1}-\frac{K_Y\cdot A^n}{2n!}m^n+o(m^n),\\
+ \chi(Y,D_m+B)&=\frac{A^{n+1}}{(n+1)!}m^{n+1}+O(m^n).
+\end{align*}
+Now $h^0(X,mL)=Vm^n/n!+O(m^{n-1})$ and $K_Y\cdot A^n=K_{Y/\PP^1}\cdot A^n-2V$. In \eqref{eq:2.5} the two terms $Vm^n/n!$ cancel, and the lower bound for $h^0(Y,D_m)$ gives the upper bound \eqref{eq:2.4} for $W(m)$. The two bounds together give \eqref{eq:2.3}.
+\end{proof}
+
+\subsection{Multiplication over a product of curves}
+The pair of spaces of sections used in Lemma~\ref{thm:3.5} will vary with the degree. We therefore give a version of \cite[Lemmas 4.9--4.11]{Liu} with constants uniform in the two line bundles. Throughout this subsection the curves are fixed and have genus greater than one, and the line bundles are external products.
+
+\begin{lemma}\label{thm:2.2}
+Let $U,V'$ be the spaces of sections of two line bundles on the product of curves, and let $W$ be the space of sections of their tensor product. Suppose the degree of each bundle on each factor lies in $[cm,Cm]$ for fixed $0<c<C$. Equip the three spaces with increasing flags whose entries are bounded in absolute value by $Cm$. Assume that a product of sections of entries $a,b$ has entry at most $a+b$. Then the mean entries satisfy
+\[
+ \bar i_W\le\bar i_U+\bar i_{V'}+C'e^{-c'm}
+\]
+for all sufficiently large $m$, where $c',C'>0$ depend only on the curves and on $c,C$.
+\end{lemma}
+\begin{proof}
+For a curve of genus $g$, equip its universal covering disk with the volume form $dx\,dy/(\pi(g-1)(1-|z|^2)^2)$, of quotient mass one. Use Hermitian metrics of constant curvature on the line bundles and the induced metric on their tensor product. In a suitable holomorphic frame on the disk the squared norm in degree $d$ is $(1-|z|^2)^{d/(g-1)}$. The monomial integral is
+\[
+ \|z^j\|^2=\frac{j!\,\Gamma(d/(g-1)-1)}{(g-1)\Gamma(j+d/(g-1))}.
+\]
+Summing the series, the disk kernel and its invariant norm are
+\begin{align*}
+ \widetilde\Pi_d(z,w)&=(d+1-g)(1-z\bar w)^{-d/(g-1)},\\
+ |\widetilde\Pi_d(z,w)|&=(d+1-g)\cosh\left(\frac{\dist(z,w)}2\right)^{-d/(g-1)}.
+\end{align*}
+Here the distance has curvature $-1$ normalization. The kernel on the curve is the sum over deck translates of $w$, with the fibres identified by the unitary deck action. For completeness, a lifted section has coefficient bounded by $C_s(1-|z|^2)^{-d/(2g-2)}$. It is integrable for the disk weight when $d>2g-2$. The reproducing identity follows by angular integration of its Taylor coefficients against the kernel, whose series converges absolutely and uniformly in $w$ for fixed $z$. Unfolding the integral proves the quotient formula.
+
+For bundles of degrees $d,e$, denote their kernels on the curve by $\Pi_d,\Pi_e$ and that of their tensor product by $\Pi_{d+e}$. In the product of the two sums, the terms with equal deck indices give
+\[
+ \frac{(d+1-g)(e+1-g)}{d+e+1-g}\,\Pi_{d+e}.
+\]
+For unequal indices at least one distance is at least the injectivity radius. Using half of the corresponding exponent gives $O(e^{-c'm})$. The remaining sums are bounded after removing the degree prefactors, since the number of translates at distance in $[j,j+1)$ is $O(e^j)$ by disjoint ball packing. Lowering $c'$ absorbs polynomial factors. This also gives $\Pi_d(z,z)=d+1-g+O(e^{-c'm})$. These bounds are uniform in the flat part of each bundle.
+
+Let $q:U\otimes V'\to W$ be multiplication and write $u,v,w$ for the dimensions. Taking products of the kernel estimates over the factors gives, in operator norm,
+\[
+ qq^*=\frac{uv}w I+O(e^{-c'm}),\qquad \Tr_{V'}(q^*q)=vI+O(e^{-c'm}),\qquad \Tr_U(q^*q)=uI+O(e^{-c'm}).
+\]
+Indeed the kernel of $qq^*$ is the product kernel, and the first partial trace pairs two sections of $U$ against the diagonal kernel of $V'$. The uniform kernel errors give the stated operator bounds by integration against a measure of mass one. Thus $q$ is onto for large $m$ and the projector $\Pi=q^*(qq^*)^{-1}q$ satisfies
+\[
+ \Tr_{V'}\Pi=\frac wu I+O(e^{-c'm}),\qquad \Tr_U\Pi=\frac wv I+O(e^{-c'm}).
+\]
+Here we used $(qq^*)^{-1}=(w/uv)I+O(e^{-c'm})$. The dimensions grow polynomially in $m$, so a decrease in $c'$ absorbs the factors introduced by inversion and partial traces.
+
+Take orthonormal bases adapted to the flags on $U,V'$ with entries $a_i,b_j$. Use an orthonormal basis also in $W$. Assign cost $a_i+b_j$ to the column indexed by $(i,j)$. Taking independent columns in order of increasing cost gives a basis of least cost. Its cost is the sum of the entries of the quotient flag and hence is at least $w\bar i_W$ by compatibility with multiplication. Weight each column basis by the squared modulus of its minor divided by $\det(qq^*)$. Cauchy--Binet gives total mass one and inclusion probabilities $\Pi_{ij,ij}$, by differentiating the determinant after scaling one column. Hence
+\[
+ w\bar i_W\le\sum_{i,j}(a_i+b_j)\Pi_{ij,ij}=\frac wu\sum_i a_i+\frac wv\sum_j b_j+O(e^{-c'm}).
+\]
+Dividing by $w$ proves the result.
+\end{proof}
+
+\section{Main results}
+\subsection{A rational weight with an irrational zero}\label{sec:3.1}
+We first construct a weighted functional on the square $P=[-1,1]^2$ whose non-affine convex zeros have a prescribed irrational crease. In \S\ref{sec:3.2} we realize the weight by a projective bundle construction. Write $dx\,dy$ for area and take $d\sigma=dy$ on the vertical edges and $d\sigma=2\,dx$ on the horizontal edges. These densities account for the bidegree $(2,1)$ of the fibre polarization. Fix
+\begin{equation}\label{eq:3.1}
+ (a_1,a_2,a_3,a_4)=(1,2,3,1),\qquad (\tau_1,\tau_2,\tau_3,\tau_4)=(-1/4,0,0,1/2).
+\end{equation}
+For an integer $N\ge3$, to be chosen sufficiently large, let
+\[
+ \lambda=\frac{N-\sqrt{N^2-4}}2,\qquad \lambda'=\frac{N+\sqrt{N^2-4}}2.
+\]
+The numbers $\lambda,\lambda'$ are irrational conjugates with $0<\lambda<1<\lambda'$ and $\lambda\lambda'=1$. As in \cite[(3.5)]{TZ}, we use the polynomials $p,q$, with a common factor suppressed. For parameters $w_1,\ldots,w_4$ to be determined, let
+\begin{align}
+ p(x,y)&=\prod_{i=1}^4\left(1-\frac{a_i^2}{N^2}(x+\tau_i y)^2\right),\label{eq:3.2}\\
+ q(x,y)&=-\sum_{i=1}^4\frac{N^2w_i}{2a_i^2}\prod_{j\ne i}\left(1-\frac{a_j^2}{N^2}(x+\tau_j y)^2\right),\notag\\
+ \Sb&=\frac{\displaystyle\int_{\partial P}p\,d\sigma+2\int_P q\,dx\,dy}{\displaystyle\int_P p\,dx\,dy}.\notag
+\end{align}
+The weighted analogue of \cite[(2.22)]{TZ} is
+\begin{equation}\label{eq:3.3}
+ \LP(v)=\int_{\partial P}pv\,d\sigma-\int_P(\Sb p-2q)v\,dx\,dy.
+\end{equation}
+It vanishes on affine functions by central symmetry and the formula for $\Sb$. To isolate the terms of order $N^2$, expand the $i$-th factor of $p$ in each summand of $2q$. This gives
+\begin{equation}\label{eq:3.4}
+ \Sb p-2q=\left(\Sb+\sum_{i=1}^4\frac{N^2w_i}{a_i^2}\right)p+\sum_{i=1}^4w_i(x+\tau_i y)^2\prod_{j\ne i}\left(1-\frac{a_j^2}{N^2}(x+\tau_j y)^2\right).
+\end{equation}
+
+\begin{lemma}\label{thm:3.1}
+For all sufficiently large integers $N$ there exist positive rational $w_i$ such that
+\[
+ \LP((x-\lambda y)_+)=0,\qquad \left.\frac d{ds}\LP((x-sy)_+)\right|_{s=\lambda}=0.
+\]
+Moreover,
+\begin{equation}\label{eq:3.5}
+ (w_1,w_2,w_3,w_4)\longrightarrow\left(\frac{19}{24},\frac{49}{20},\frac{189}{80},\frac{19}{48}\right).
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $|s|<1$ direct integration gives
+\begin{align}
+ F(s)&=\int_{-1}^1(1-sy)p(1,y)\,dy+2\sum_{y=\pm1}\int_{sy}^1(x-sy)p(x,y)\,dx\notag\\
+ &\qquad-\int_{-1}^1\int_{sy}^1(x-sy)(\Sb p-2q)(x,y)\,dx\,dy=\LP((x-sy)_+).\label{eq:3.6}
+\end{align}
+The integral expression in \eqref{eq:3.6} is a polynomial in $s$, which we continue to denote by $F$ for all $s$. At $\lambda'>1$ we use only this polynomial continuation. To obtain rational weights, we impose the same two conditions at both conjugate roots and solve the four affine linear equations
+\begin{equation}\label{eq:3.7}
+ F(\lambda)=F'(\lambda)=F(\lambda')=F'(\lambda')=0.
+\end{equation}
+We compute the limits of the coefficients as $N\to\infty$, keeping the $w_i$ as variables. Integrating \eqref{eq:3.4} and using $\LP(1)=0$, we obtain
+\[
+ \Sb+\sum_i\frac{N^2w_i}{a_i^2}\longrightarrow\frac{12-\sum_i w_i\int_P(x+\tau_i y)^2\,dx\,dy}{4}=3-\sum_i w_i\frac{1+\tau_i^2}3.
+\]
+Consequently
+\[
+ p\longrightarrow1,\qquad \Sb p-2q\longrightarrow3+\sum_{i=1}^4w_i\left((x+\tau_i y)^2-\frac{1+\tau_i^2}3\right).
+\]
+Since $\lambda\to0$, $\int_0^1 x(x^2-1/3)\,dx=1/12$ and $\int_{-1}^1 y^2\,dy=2/3$, we get
+\begin{align*}
+ F(\lambda)&\longrightarrow2+2-3-\frac16\sum_i w_i,\\
+ F'(\lambda)&\longrightarrow\sum_i2w_i\tau_i\int_0^1 x\,dx\int_{-1}^1 y^2\,dy=\frac23\sum_i w_i\tau_i.
+\end{align*}
+
+For the other two equations we use
+\[
+ \int_{sy}^1(x-sy)x^k\,dx=\frac1{k+2}-\frac{sy}{k+1}+\frac{(sy)^{k+2}}{(k+1)(k+2)}.
+\]
+We have $\lambda'/N\to1$. Consider $N^{-4}F(\lambda')$ and $N^{-3}F'(\lambda')$. In the expansion of $p$, selecting $r$ quadratic factors gives a coefficient of order $N^{-2r}$ and degree at most $2r$ in $x$. In the boundary integrals its contribution to $F(\lambda')$ is $O(N^2)$, and its derivative is $O(N)$. The same bounds hold for the first term on the right of \eqref{eq:3.4}, whose prefactor is bounded coefficientwise. In the remaining terms, selecting $r$ quadratic factors from the product gives a factor $N^{-2r}$ and degree at most $2r+2$ in $x$. Thus only $x^{2r+2}$ contributes to the scaled limits. For $k=2r+2$, integrating the last term of the preceding identity and its $s$-derivative in $y$ gives the respective factors, before the overall minus sign,
+\begin{align*}
+ \frac2{(k+1)(k+2)(k+3)}&=\int_0^1 z^k(1-z)^2\,dz,\\
+ \frac2{(k+1)(k+3)}&=2\int_0^1 z^k(1-z)\,dz-\int_0^1 z^k(1-z)^2\,dz.
+\end{align*}
+The first factor gives the moment with $j=2$. Adding the two factors and dividing by two gives the moment with $j=1$. Thus the last two limiting equations are equivalent to
+\[
+ \sum_i w_i\int_0^1 z^2(1-z)^j\prod_{l\ne i}(1-a_l^2z^2)\,dz=0,\qquad j=1,2.
+\]
+After rescaling and reordering the equations, integration of the powers of $z$ gives the limiting system
+\begin{equation}\label{eq:3.8}
+ \begin{pmatrix}
+ 1&1&1&1\\
+ 11/120&-37/840&-1/2520&11/120\\
+ 43/1980&-197/13860&53/13860&43/1980\\
+ -1/4&0&0&1/2
+ \end{pmatrix}
+ \begin{pmatrix}w_1\\w_2\\w_3\\w_4\end{pmatrix}
+ =\begin{pmatrix}6\\0\\0\\0\end{pmatrix}.
+\end{equation}
+The determinant is $-16/24255$. The last row gives $w_1=2w_4$, and the first three give
+\[
+ w_1+w_4=19/16,\qquad w_2=49/20,\qquad w_3=189/80.
+\]
+Thus \eqref{eq:3.7} is nonsingular for all sufficiently large $N$, and its solutions satisfy \eqref{eq:3.5}. For each such $N$ the coefficients of \eqref{eq:3.7} lie in $\QQ(\sqrt{N^2-4})$. Conjugation exchanges the two pairs of equations. Uniqueness gives $w_i\in\QQ$, and \eqref{eq:3.5} gives $w_i>0$.
+\end{proof}
+
+\begin{proposition}\label{thm:3.2}
+For the weights of Lemma~\ref{thm:3.1} and all sufficiently large $N$, $p>0$ and $\Sb p-2q>0$ on $P$. For each continuous convex $v$ on $P$,
+\[
+ \LP(v)\ge0,\qquad \LP(v)=0\quad\Longleftrightarrow\quad v=\ell+c(x-\lambda y)_+,\quad \ell\ \text{affine},\quad c\ge0.
+\]
+No affine reflection of $P$ preserves $p$.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:3.5},
+\[
+ \sum_i w_i\to6,\qquad \sum_i w_i\tau_i\to0,\qquad \sum_i w_i\tau_i^2\to\frac{19}{24\cdot16}+\frac{19}{48\cdot4}=\frac{19}{128}.
+\]
+Hence $p\to1$ and $\Sb p-2q\to1+6x^2+\frac{19}{128}(y^2-1/3)>0$ uniformly. Denote the limiting functional by $\LP^\infty$. For smooth $v$, two integrations by parts give
+\begin{equation}\label{eq:3.9}
+ \LP^\infty(v)=\int_P\left[\frac{x^2(1-x^2)}2 v_{xx}+\left(1-y^2-\frac{19}{1536}(1-y^2)^2\right)v_{yy}\right]dx\,dy.
+\end{equation}
+The two coefficients in brackets vanish at the respective endpoints. Their outward derivatives are $-1,-2$, and their second derivatives are $1-6x^2$ and $-2-\frac{19}{128}(y^2-1/3)$. For an affine function $\ell$, call $\ell_+$ a hinge. For a hinge with $|\nabla\ell|=1$ cutting the interior, its Hessian is $\nabla\ell\otimes\nabla\ell$ times length measure on the chord. One-dimensional integration on slices gives \eqref{eq:3.9} also for such a hinge. The coefficient of $v_{yy}$ is strictly positive in the interior, while that of $v_{xx}$ vanishes there only on $x=0$. Hence a hinge cutting the interior has zero limiting value precisely when its chord is $x=0$.
+
+We next consider chords near $x=0$. For $|s|+|b|<1$, the second directional derivative of $(s,b)\mapsto\LP((x-sy-b)_+)$ in the direction $(u,v)$ is
+\begin{equation}\label{eq:3.10}
+ 2\sum_{y=\pm1}p(sy+b,y)(uy+v)^2-\int_{-1}^1(\Sb p-2q)(sy+b,y)(uy+v)^2\,dy.
+\end{equation}
+At $(0,0)$ its limit is
+\[
+ 4(u^2+v^2)-\frac23u^2-2v^2-\frac{19}{128}\left(\frac25-\frac29\right)u^2=2v^2+\left(\frac{10}3-\frac{19}{720}\right)u^2.
+\]
+By uniform convergence of the coefficients in \eqref{eq:3.10}, the Hessian is uniformly positive definite on a fixed small disk about the origin for all large $N$. Central symmetry and vanishing on affine functions make the functional even in $b$. Thus its $b$-derivative vanishes at $(\lambda,0)$, and Lemma~\ref{thm:3.1} gives both the vanishing of the $s$-derivative and the value zero there. Since $\lambda\to0$, strict convexity on the disk gives the desired uniqueness for nearby chords.
+
+For the other chords we normalize $|\nabla\ell|=1$ and choose the sign so that $\ell(0)\le0$. This does not change the value of the functional since $\ell_+-(-\ell)_+=\ell$. As $\operatorname{div}(\ell_+^2\nabla\ell/2)=\ell_+$ and $d\sigma$ dominates arclength, the divergence theorem gives
+\[
+ \int_P\ell_+\,dx\,dy\le\frac{\max_P\ell_+}2\int_{\partial P}\ell_+\,d\sigma.
+\]
+Since $p$ is uniformly bounded below by a positive constant and $\Sb p-2q$ is uniformly bounded above, this proves positivity whenever $0<\max_P\ell_+$ is sufficiently small, uniformly in $N$. The remaining normalized chords outside the preceding neighborhood form a compact family on which the limiting functional is strictly positive. Uniform convergence gives positivity there as well.
+
+We now pass from hinges to continuous convex functions, adapting the proof of \cite[Lemma 4.2]{TZ} to the two varying densities. Choose boundary nodes including the vertices, with mesh tending to zero. Let $v_j$ be the lower convex envelope of the values of $v$ at these nodes. Then $v_j\ge v$ by convexity, and $v_j\to v$ uniformly on the boundary by linear interpolation. Triangulate the affine regions of $v_j$ using their vertices. Since all vertices lie on $\partial P$, each interior edge is a full chord. Convexity makes the jump of the gradient across that chord a nonnegative multiple of the unit normal pointing to the new side. Subtracting the corresponding multiple of the normalized hinge removes this jump and changes no other jump. Thus $v_j$ is affine plus a nonnegative sum of hinges. It follows that
+\[
+ 0\le\LP(v_j)+\int_P(\Sb p-2q)(v_j-v)\,dx\,dy=\int_{\partial P}pv_j\,d\sigma-\int_P(\Sb p-2q)v\,dx\,dy\longrightarrow\LP(v).
+\]
+If $\LP(v)=0$, both nonnegative terms tend to zero. Since $\Sb p-2q$ has a positive lower bound, $v_j\to v$ in $L^1(P)$ and $\LP(v_j)\to0$. On a closed ball in $P^\circ$ disjoint from $x=\lambda y$, all normalized hinges whose chords meet the ball have a common positive lower bound for $\LP$, by compactness. Their coefficients have sum tending to zero. Normalized hinges cutting $P$ are uniformly bounded by its diameter, so these terms tend uniformly to zero in sum. The remaining sum is affine on the ball. Affine functions form a closed subspace of $L^1$ on the ball, hence $v$ is locally affine off the crease and therefore affine on each of the two connected sides. Continuity and convexity give the stated formula. Its converse follows from Lemma~\ref{thm:3.1}.
+
+Finally the quadratic part of $p$ at the origin is
+\[
+ -\frac1{N^2}\sum_i a_i^2(x+\tau_i y)^2=-\frac1{N^2}\left(15x^2+\frac12xy+\frac5{16}y^2\right).
+\]
+The mixed coefficient is nonzero and the diagonal coefficients differ. This excludes both coordinate reflections and both diagonal reflections, which exhaust the affine reflections of the square.
+\end{proof}
+
+\subsection{The polarized manifold}\label{sec:3.2}
+Fix $N$ large enough for Lemma~\ref{thm:3.1} and Proposition~\ref{thm:3.2}. Since the $w_i$ are rational, for each $i$ we can choose a sufficiently divisible positive integer $d_i$ so that
+\begin{equation}\label{eq:3.11}
+ g_i=1+\frac{d_iN^2w_i}{4a_i^2}
+\end{equation}
+and the degrees below are integers. Take smooth projective curves $C_i^+,C_i^-$ of genus $g_i$ and set
+\[
+ B=\prod_{i=1}^4(C_i^+\times C_i^-).
+\]
+Choose external product line bundles $M,L_1,L_2$ whose degrees on $C_i^\pm$ are
+\begin{equation}\label{eq:3.12}
+ d_i\left(1\mp\frac{a_i(1+\tau_i)}N\right),\qquad \pm\frac{d_i a_i}N,\qquad \pm\frac{2d_i a_i\tau_i}N,
+\end{equation}
+respectively. Using the convention that projective bundles parametrize one-dimensional quotients, define $X$ with projection $\pi:X\to B$ and its polarization $L$ by
+\[
+ X=\PP_B(\mathcal O_B\oplus L_1)\times_B\PP_B(\mathcal O_B\oplus L_2),\qquad L=\mathcal O_X(2,1)\otimes\pi^*M.
+\]
+Thus $n=10$. The fibre scalings give the decomposition
+\begin{equation}\label{eq:3.13}
+ H^0(X,mL)=\bigoplus_{j=0}^{2m}\bigoplus_{k=0}^m V_{m,j,k},\qquad V_{m,j,k}=H^0(B,M^mL_1^jL_2^k).
+\end{equation}
+We use the moment coordinates
+\[
+ x=j/m-1,\qquad y=2k/m-1.
+\]
+In each block the factor degrees are
+\begin{equation}\label{eq:3.14}
+ m\ell_i^\pm(x,y)=md_i\left(1\pm\frac{a_i}N(x+\tau_i y)\right)>0.
+\end{equation}
+By \eqref{eq:3.14} with $m=1$, all six line summands of $\pi_*L$ are ample. Thus $\pi_*L$ is ample, and the relative linear system embeds $X$ in $\PP_B(\pi_*L)$ by $\mathcal O(2,1)$ on each fibre. Its tautological line bundle restricts to $L$, proving ampleness.
+
+Since $H^0(B,T_B)=0$, every holomorphic vector field is vertical. For each of the two projective bundles the relative Euler sequence gives the trace-free endomorphisms of $\mathcal O_B\oplus L_i$ after pushforward. By \eqref{eq:3.12} each $L_i$ and its inverse have a negative degree on some factor. Thus
+\[
+ H^0(B,L_i)=H^0(B,L_i^{-1})=0,\qquad \Aut^\circ(X,L)=(\CC^*)^2.
+\]
+Indeed the two independent fibre scalings lift to $L$ and their infinitesimal generators span the space of vector fields.
+
+Let $D=\prod_i d_i^2$. For all sufficiently large $m$, Riemann--Roch on the curves gives, uniformly in $j,k$,
+\begin{align}
+ \dim V_{m,j,k}&=\prod_{i,\pm}(m\ell_i^\pm+1-g_i)\notag\\
+ &=Dm^8p(x,y)\left(1-\frac1m\sum_{i,\pm}\frac{g_i-1}{\ell_i^\pm(x,y)}+O(m^{-2})\right).\label{eq:3.15}
+\end{align}
+The mesh sizes in $x$ and $y$ are $1/m$ and $2/m$, respectively. The trapezoidal rule gives, for smooth $v$,
+\[
+ \sum_{j,k}v(x,y)=\frac{m^2}2\int_P v\,dx\,dy+\frac m4\int_{\partial P}v\,d\sigma+O(1).
+\]
+Using $h^0(X,mL)=\frac V{n!}m^n(1+\frac{\Sb}{2m}+O(m^{-2}))$ in \eqref{eq:3.15} gives
+\begin{align}
+ \frac V{n!}&=\frac D2\int_P p\,dx\,dy,\notag\\
+ \Sb\int_P p\,dx\,dy&=\int_{\partial P}p\,d\sigma-\int_P p\sum_{i,\pm}\frac{2(g_i-1)}{\ell_i^\pm}\,dx\,dy.\label{eq:3.16}
+\end{align}
+For each $i$, adding the two terms in \eqref{eq:3.16} corresponding to $C_i^\pm$ and using \eqref{eq:3.11} and \eqref{eq:3.14} gives
+\begin{align*}
+ \sum_\pm\frac{2(g_i-1)}{\ell_i^\pm}&=\frac{N^2w_i}{a_i^2}\frac1{1-a_i^2(x+\tau_i y)^2/N^2}\\
+ &=\frac{N^2w_i}{a_i^2}+\frac{w_i(x+\tau_i y)^2}{1-a_i^2(x+\tau_i y)^2/N^2}.
+\end{align*}
+Thus, in the notation of \cite[(3.5)]{TZ} with $\beta_i=1-g_i$,
+\begin{equation}\label{eq:3.17}
+ \prod_{i,\pm}\ell_i^\pm=Dp,\qquad
+ \sum_{i,\pm}\beta_i\frac{Dp}{\ell_i^\pm}=-\sum_i\frac{DN^2w_i}{2a_i^2}\prod_{j\ne i}\left(1-\frac{a_j^2}{N^2}(x+\tau_j y)^2\right)=Dq.
+\end{equation}
+After cancellation of $D$, \eqref{eq:3.16} gives exactly the value of $\Sb$ used in \S\ref{sec:3.1}.
+
+\subsection{An arbitrary test configuration}
+Fix a normal test configuration with relatively ample real polarization and use the filtration \eqref{eq:2.2}. Neither fibre scaling is assumed to act on the total space. To induce filtrations on the blocks in \eqref{eq:3.13}, fix $\xi\in S^1$ and order the blocks by increasing $\xi\cdot(x,y)$, breaking ties by either of the two orders in the perpendicular direction. The largest block occurring in a section is its leading block.
+
+For a given block $V_{m,j,k}$, write $U_{\le(j,k)}$ for the sum of all blocks up to and including it, and $U_{<(j,k)}$ for the sum of the preceding blocks. At level $h$ the induced filtration on $V_{m,j,k}$ is the image of $\mathcal F_h H^0(X,mL)\cap U_{\le(j,k)}$ under projection to this block. The kernel is the intersection with $U_{<(j,k)}$. Thus the dimensions telescope at each level, preserving the multiset of entries. In the unnormalized characters $(j,k)$ the order within each degree is induced by the linear form $\xi_1j+2\xi_2k$ with the analogous tie rule. The order is therefore compatible with addition. Since the section ring is a domain, the product of the leading components is nonzero and is the leading component of the product. Thus the induced filtrations are multiplicative.
+
+Let $\bar i_{m,j,k}$ be the mean entry of the induced filtration on $V_{m,j,k}$. We use a convex transform as in \cite{BC}. We include the argument to obtain convergence along each interior rational slice as well as a bound uniform up to the boundary.
+
+\begin{lemma}\label{thm:3.3}
+For each order there is a bounded continuous convex function $G$ on the polytope
+\[
+ \Omega=\{(x,y,z)\mid(x,y)\in P,\ 0\le z_i^\pm\le\ell_i^\pm(x,y)\}.
+\]
+Here $z=(z_i^\pm)_{i=1}^4$. For each $(x,y)$, let $\varphi(x,y)$ be the mean of $G(x,y,\cdot)$ on the corresponding box with respect to normalized Lebesgue measure. Then $\varphi$ is continuous and convex, and
+\begin{align}
+ \lim_{m\to\infty}\frac{W(m)}{m^{n+1}}&=\frac D2\int_P p\varphi\,dx\,dy,\label{eq:3.18}\\
+ \bar i_{m,j,k}-m\varphi(x,y)&\ge-Ce^{-cm}.\label{eq:3.19}
+\end{align}
+The estimate \eqref{eq:3.19} holds uniformly in $j,k$ for all sufficiently large $m$. For a fixed rational point $(x,y)\in P^\circ$, the distribution of the entries in its block divided by $m$ converges to that of $G(x,y,\cdot)$ on the box as $m\to\infty$ through all degrees for which $j=m(x+1)$ and $k=m(y+1)/2$ are integers.
+\end{lemma}
+\begin{proof}
+Fix one point on each curve. In each block take the first nonzero Taylor monomial in lexicographic order there. Use local frames of $M,L_1,L_2$ and their products. The orders add under multiplication. For a fixed leading monomial the leading coefficient is a scalar, so the successive quotients are one-dimensional. A factor of degree $d$ has all orders $0,\ldots,d-2g$ for large $d$, since successive dimensions drop by one by Riemann--Roch. No order exceeds $d$. Tensoring adapted bases gives all the corresponding products of orders.
+
+For each attainable index $(j,k,\alpha)$, where $\alpha$ is the vector of Taylor orders, take the least entry of a section with this leading index. Call it $i_{m,j,k,\alpha}$. Elimination within each block again preserves all entries with multiplicity. The normalized index is $(x,y,\alpha/m)$. The closure of the union of all vertical half-lines starting at
+\[
+ \left(x,y,\frac\alpha m,\frac{i_{m,j,k,\alpha}}m\right)
+\]
+is a convex epigraph. Indeed, for two sections of degrees $m_1,m_2$, products of their powers give convex combinations with coefficients $r m_1/(r m_1+s m_2)$ and $s m_2/(r m_1+s m_2)$, by subadditivity of the entries. These coefficients are dense as the positive integers $r,s$ vary. Every point of the normalized degree-$m$ lattice in a fixed compact subset of $\Omega^\circ$ is attained for all sufficiently large degrees by the order ranges above. Linear bounds give the whole base $\Omega$ and a bounded lower semicontinuous convex function $G$. It is continuous also at the boundary. From a fixed point of a polytope every inward segment extends to a length bounded below by the distance to the finitely many nonincident facets. Convexity along these segments and boundedness give upper semicontinuity at that point.
+
+We claim that the normalized entries converge to $G$ uniformly on each compact subset of $\Omega^\circ$. They are at least $G$ by construction. Let attainable normalized indices tend to an interior point $u$ in degrees $m\to\infty$. Fix $0<\delta<1$. By the definition of the closed epigraph, choose an attainable index $u_0$ of degree $m_0$ within $\delta^2$ of $u$ with normalized entry at most $G(u)+\delta$. Use $\lfloor(1-\delta)m/m_0\rfloor$ copies of this section. The remaining degree is between $\delta m$ and $\delta m+m_0$. The remaining normalized index tends to
+\[
+ \frac{u-(1-\delta)u_0}\delta,\qquad \left|\frac{u-(1-\delta)u_0}\delta-u\right|\le\delta.
+\]
+For sufficiently small $\delta$ the residual normalized indices lie in a fixed compact subset of $\Omega^\circ$ for large $m$. Their unnormalized indices are integral, and the residual degree tends to infinity. The order ranges above therefore give sections realizing them. Subadditivity gives an upper limit at most $(1-\delta)(G(u)+\delta)+C\delta$. Let $\delta\downarrow0$. Compactness proves the claim.
+
+In each block the omitted orders lie in boundary strips of bounded lattice thickness. By \eqref{eq:3.14} these strips account for $O(m^7)$ points out of order $m^8$, uniformly in the block. Outside a fixed boundary layer the convergence just proved is uniform, and the proportion of points in the layer tends to zero with its width. Hence by boundedness and Riemann sums the joint law of the moment coordinates and normalized entries tends to the law of $(x,y,G(x,y,z))$ for normalized volume on $\Omega$. The same proof at a fixed interior rational point gives the asserted slice law. The volume of the box at $(x,y)$ is $Dp(x,y)$, and the mesh in the first two coordinates has area $2/m^2$. This gives the factor $D/2$ in \eqref{eq:3.18}. The mean $\varphi$ is continuous since the boxes have continuous positive side lengths.
+
+By \eqref{eq:3.14}, the factor degrees are uniformly comparable to $m$. Lemma~\ref{thm:2.2} thus gives, for any two blocks of degree $m$,
+\begin{equation}\label{eq:3.20}
+ \bar i_{2m,j+j',k+k'}\le\bar i_{m,j,k}+\bar i_{m,j',k'}+Ce^{-cm}.
+\end{equation}
+Take two interior rational points, use common multiples of their denominators, divide by $2m$ and pass to the limit. This proves midpoint convexity of $\varphi$, hence convexity by continuity. For one block, iterating \eqref{eq:3.20} gives
+\[
+ \frac{\bar i_{2^rm,2^rj,2^rk}}{2^r}\le\bar i_{m,j,k}+\sum_{l=0}^{r-1}2^{-l-1}Ce^{-c2^lm}.
+\]
+At an interior point the left side tends to $m\varphi(x,y)$. At a boundary point its lower limit is at least $m\varphi(x,y)$ by the pointwise lower bound from the epigraph and the same box Riemann sums. Letting $r\to\infty$ and bounding the sum by $Ce^{-cm}$ gives \eqref{eq:3.19}.
+\end{proof}
+
+\begin{proposition}\label{thm:3.4}
+For every normal test configuration with relatively ample real polarization and every order as above,
+\[
+ \Fut(\X,\LL)\ge\frac{\LP(\varphi)}{\int_P p\,dx\,dy}\ge0.
+\]
+If $\Fut=0$, then, for each order and every prescribed positive integer $l$, there are an affine function $\ell$ and a constant $c\ge0$ such that along the sequence of Lemma~\ref{thm:2.1} we have
+\begin{equation}\label{eq:3.21}
+ \sum_{j,k}\left|\bar i_{m,j,k}-m\varphi(x,y)\right|=o(m^2),\qquad \varphi=\ell+c(x-\lambda y)_+.
+\end{equation}
+\end{proposition}
+\begin{proof}
+We need a one-sided trapezoidal estimate because $\varphi$ need not be smooth. For smooth $p\ge0$ and continuous convex $\varphi$ on $P$, we claim that
+\begin{equation}\label{eq:3.22}
+ \sum_{j,k}p\varphi\ \ge\ \frac{m^2}2\int_P p\varphi\,dx\,dy+\frac m4\int_{\partial P}p\varphi\,d\sigma-O(1).
+\end{equation}
+On any coordinate interval $[a,b]$ of length $h$, convexity bounds $\varphi$ by the interpolation of its two values. For $0\le t\le1$, Taylor's formula for $p$ gives
+\begin{align*}
+ (p\varphi)((1-t)a+tb)&\le((1-t)p(a)+tp(b))((1-t)\varphi(a)+t\varphi(b))+O(h^2)\\
+ &\le(1-t)(p\varphi)(a)+t(p\varphi)(b)+Ch|\varphi(a)-\varphi(b)|+Ch^2.
+\end{align*}
+Integrating and summing gives an error $O(h^2)$ for the composite trapezoidal integral, since the variation on each line is at most $4\|\varphi\|_\infty$. Apply this in both coordinates. The sum with half weights on edges and quarter weights at corners is at least $\frac{m^2}2\int_P p\varphi-O(1)$. Restoring the missing weights adds half of each edge sum, up to an $O(1)$ corner correction. The edge sums have $O(1)$ errors by bounded variation, giving the boundary term in \eqref{eq:3.22}. For a smooth signed coefficient the bounded variation estimate alone gives the area term with error $O(m)$ in the unweighted sum.
+
+Using \eqref{eq:3.15}, \eqref{eq:3.17} and \eqref{eq:3.22}, we get
+\begin{align}
+ m\sum_{j,k}(\dim V_{m,j,k})\varphi(x,y)&\ge\frac D2 m^{n+1}\int_P p\varphi\,dx\,dy\notag\\
+ &\quad+\frac D4 m^n\left(\LP(\varphi)+\Sb\int_P p\varphi\,dx\,dy\right)-O(m^{n-1}).\label{eq:3.23}
+\end{align}
+From \eqref{eq:2.3} and \eqref{eq:3.18},
+\begin{equation}\label{eq:3.24}
+ -\frac{A^{n+1}}{(n+1)!}=\frac D2\int_P p\varphi\,dx\,dy.
+\end{equation}
+Subtract \eqref{eq:3.23} from \eqref{eq:2.4}. Using \eqref{eq:3.19}, \eqref{eq:1.1} and \eqref{eq:3.16} we obtain along the chosen sequence
+\begin{align*}
+ -o(1)&\le\frac1{m^n}\sum_{j,k}(\dim V_{m,j,k})(\bar i_{m,j,k}-m\varphi(x,y))\\
+ &\le\frac{K_{Y/\PP^1}\cdot A^n}{2n!}+\frac{\Sb A^{n+1}}{2(n+1)!}-\frac D4\LP(\varphi)+o(1)\\
+ &=\frac D4\left(\Fut(\X,\LL)\int_P p\,dx\,dy-\LP(\varphi)\right)+o(1).
+\end{align*}
+Letting $m\to\infty$ and applying Proposition~\ref{thm:3.2} proves the inequalities. If $\Fut=0$, then $\LP(\varphi)=0$, so the same proposition gives the stated form of $\varphi$. Moreover, $\dim V_{m,j,k}\ge cm^8$ uniformly and the negative parts in \eqref{eq:3.19} are exponentially small. Thus the sum of the absolute errors weighted by $\dim V_{m,j,k}$ is $o(m^{10})$. Dividing by the uniform lower bound gives \eqref{eq:3.21}.
+\end{proof}
+
+\subsection{Integral gradients in the equality case}
+\begin{lemma}\label{thm:3.5}
+If $\Fut=0$, then $G(x,y,z)=\varphi(x,y)$ throughout $\Omega$ for each order.
+\end{lemma}
+\begin{proof}
+Fix an interior rational point $(x,y)$ off the crease. Choose a positive integer $l$ with $j_0=l(x+1)$, $k_0=l(y+1)/2$ integral. Replacing $l$ by a sufficiently divisible multiple, we may assume that the section ring of the ample bundle
+\[
+ M^l L_1^{j_0}L_2^{k_0}\quad\text{on }B
+\]
+is generated in degree one. Its space of sections in degree $r$ is $V_{rl,rj_0,rk_0}$. The block filtrations thus give a multiplicative, linearly bounded integer filtration of the complete section ring. Adding a sufficiently large integral multiple of the degree puts it in the increasing positive convention of \cite{Sz}. This leaves all centered norms and Chow weights unchanged.
+
+Let $m\to\infty$ along the sequence in \eqref{eq:3.21} for this $l$. The point $(x,y)$ is a mesh point for every such $m$. There are at least $cm^2$ symmetric pairs of mesh points in a fixed small disk about $(x,y)$ in the same affine region of $\varphi$. Each point occurs at most twice when ordered pairs are counted. By \eqref{eq:3.21} the average of the sums of the two absolute errors is bounded by $o(m^2)/(cm^2)=o(1)$. Choose a pair with error sum at most this average. Its indices satisfy
+\[
+ j+j'=2m(x+1),\qquad k+k'=m(y+1).
+\]
+Since the two values of $\varphi$ add to $2\varphi(x,y)$, \eqref{eq:3.20} and \eqref{eq:3.19} give
+\begin{equation}\label{eq:3.25}
+ \bar i_{2m,j+j',k+k'}-2m\varphi(x,y)\longrightarrow0.
+\end{equation}
+
+We use the Chow weight in \cite[Eq.~(2) and Proposition 11]{Sz}. For each $r$ consider the $r$-th Veronese of the section ring, regraded so that the original degree $r$ becomes degree one. Generate a filtration from the flag in this degree and denote its mean entry in regraded degree $s$ by $\bar i_s^{(r)}$. With our increasing filtration the Chow weight is
+\[
+ \operatorname{Chow}_r=\bar i_{rl,rj_0,rk_0}-\lim_{s\to\infty}\frac{\bar i_s^{(r)}}s.
+\]
+Indeed the central weights are the negatives of the entries, and the second term is the ratio of the leading total entry and Hilbert coefficients in the regraded ring. Since products of sections with total entry at most $h$ belong to the original filtration at level $h$, the generated space at level $h$ is contained in the original one. Its entries are therefore at least those of the original filtration. The slice law of Lemma~\ref{thm:3.3} yields
+\[
+ \lim_{s\to\infty}\frac{\bar i_s^{(r)}}s\ge\lim_{s\to\infty}\frac{\bar i_{srl,srj_0,srk_0}}s=rl\varphi(x,y).
+\]
+Thus $\operatorname{Chow}_r\le\bar i_{rl,rj_0,rk_0}-rl\varphi(x,y)$. Taking $r=2m/l$ along the chosen sequence, we have $(rl,rj_0,rk_0)=(2m,j+j',k+k')$. Equation \eqref{eq:3.25} therefore gives $\liminf_{r\to\infty}\operatorname{Chow}_r\le0$.
+
+Scaling the constant curvature metrics on the curves to the prescribed degrees and taking their product gives a cscK metric in the indicated class on $B$. Its polarized automorphism group is finite since every curve has genus greater than one. By \cite[Proposition 11]{Sz}, a positive $L^2$-norm of this filtration would give $\liminf_r\operatorname{Chow}_r>0$. By \cite[Lemma 8]{Sz}, the squared norm is the leading Hilbert coefficient times the limiting variance of the entries normalized by the ray degree. In degree $r$ along the ray we have $m=rl$, so entries divided by $r$ have the limiting distribution of $lG(x,y,\cdot)$. By \eqref{eq:3.15} the squared norm is therefore
+\[
+ l^8Dp(x,y)\,l^2\operatorname*{avg}_z\left(G(x,y,z)-\varphi(x,y)\right)^2.
+\]
+The variance thus vanishes. By continuity, $G(x,y,z)=\varphi(x,y)$ on the whole box. Density of the interior rational points off the crease and continuity of the side lengths extend the equality to $\Omega$.
+\end{proof}
+
+\begin{lemma}\label{thm:3.6}
+For every order, if $\Fut=0$, the transform has the form
+\[
+ G(x,y,z)=a+b(x+1)+c(y+1)/2,\qquad b,c\in\ZZ.
+\]
+\end{lemma}
+\begin{proof}
+Fix the order. Every entry of an adapted basis in the block at $(x,y)$ is an integer and is at least $m\varphi(x,y)$ by the epigraph construction and Lemma~\ref{thm:3.5}. Hence
+\begin{equation}\label{eq:3.26}
+ 0\le\lceil m\varphi(x,y)\rceil-m\varphi(x,y)\le\bar i_{m,j,k}-m\varphi(x,y).
+\end{equation}
+On either open side of the crease write $\varphi=a+b(x+1)+c(y+1)/2$. Choose a closed rectangle of positive area in this region, with sides parallel to the axes. For all large $m$ it contains at least $c_0m^2$ pairs of horizontally adjacent mesh points. On each pair the difference of the unrounded values $m\varphi$ is $b$. Therefore
+\[
+ \dist(b,\ZZ)\le\big(\lceil ma+bj+ck\rceil-(ma+bj+ck)\big)+\big(\lceil ma+b(j+1)+ck\rceil-(ma+b(j+1)+ck)\big).
+\]
+Each point occurs in at most two pairs. Summing and using \eqref{eq:3.26} and \eqref{eq:3.21} along the chosen sequence gives $c_0m^2\dist(b,\ZZ)\le o(m^2)$, hence $b\in\ZZ$. A vertical step changes $y$ by $2/m$ and $m\varphi$ by $c$, so the same argument gives $c\in\ZZ$. If the coefficient of $(x-\lambda y)_+$ in \eqref{eq:3.21} were $\kappa>0$, the changes in $b,c$ across the crease would be $\kappa,-2\lambda\kappa$. Their ratio would be rational, contrary to $\lambda\notin\QQ$. Thus the two affine functions agree.
+\end{proof}
+
+\subsection{Independence of the order and the product configuration}
+\begin{proposition}\label{thm:3.7}
+If $\Fut=0$, the ample model is a product.
+\end{proposition}
+\begin{proof}
+\textit{Step 1.} Fix $\xi$ and let $\varphi_+,\varphi_-$ be the affine functions for the two ways of breaking ties. For each real $u$ and integer $h$, the number of entries at most $h$ in blocks with $\xi\cdot(x,y)\le u$ equals
+\[
+ \dim\left(\mathcal F_h H^0(X,mL)\cap\bigoplus_{\xi\cdot(x,y)\le u}V_{m,j,k}\right).
+\]
+This count is independent of the order within each level of $\xi\cdot(x,y)$. Hence the joint distributions of $\xi\cdot(x,y)$ and the entry divided by $m$ agree for the two orders. By the joint convergence proved in Lemma~\ref{thm:3.3} and the constancy on boxes, the two affine maps
+\[
+ (x,y)\longmapsto(\xi\cdot(x,y),\varphi_\pm(x,y))
+\]
+have the same pushforward of $p\,dx\,dy$.
+
+If one map has rank one, its image is the graph of an affine function of the first coordinate. Since $p>0$, each image is the support of the corresponding pushforward. The images agree and the first coordinates are identical, so the maps agree. If both have rank two, applying the first map and then the inverse of the second gives an affine automorphism of $P$ preserving $p\,dx\,dy$ and fixing the first linear functional. Every affine automorphism of the square fixes the centre and permutes the vertices, hence belongs to the dihedral group. In particular the absolute determinant is one, so preservation of the measure implies preservation of $p$. A nonidentity element fixing a nonzero linear functional is a reflection. This is excluded by Proposition~\ref{thm:3.2}. Thus the two functions coincide. Denote them by $\varphi_\xi$.
+
+\textit{Step 2.} The functions $\varphi_\xi$ form a finite set. By the linear bounds following \eqref{eq:2.2}, these affine functions are uniformly bounded on $P$, so their integral lattice slopes take only finitely many values. For each pair of slopes the mean against $p$ determines the constant term, and this mean is independent of the order by \eqref{eq:3.24}.
+
+Let $\xi_j\to\xi$. On any subsequence with constant affine function $\ell$, we may pass to a further subsequence approaching $\xi$ from one side or identically equal to $\xi$. In the latter case $\ell=\varphi_\xi$ by Step 1. In the former case, for any fixed section $s$, the leading block eventually agrees with that for $\xi$ and the corresponding tie rule, since only finitely many characters occur in $s$. If $(x,y)$ is the point of this block, the epigraph bound gives $i(s)\ge m\ell(x,y)$. This holds for each section separately. Taking the least entries for the leading indices and then closing the epigraph gives $\varphi_\xi\ge\ell$. Equality of the means and positivity of $p$ give equality everywhere. Thus every value recurring infinitely often is $\varphi_\xi$, proving continuity. Since $S^1$ is connected, there is one common function
+\[
+ \varphi=a+b(x+1)+c(y+1)/2.
+\]
+
+\textit{Step 3.} If $(b,c)\ne(0,0)$, take $\xi$ in the direction $(b,c/2)$, so that a leading block maximizes $bj+ck$. If $b=c=0$, take any order. For a nonzero section $s=\sum_{j,k}s_{j,k}$, the epigraph bound gives
+\[
+ i(s)\ge ma+\max_{s_{j,k}\ne0}(bj+ck).
+\]
+Apply this bound to $s^r$. Its highest character value is $r$ times that of $s$, since the top part has nonzero $r$-th power. Divide by $r$ and let $r\to\infty$. We get the comparison without rounding
+\begin{equation}\label{eq:3.27}
+ \max_E\frac{-\ord_E(\nu^*s)-md_E}{b_E}\ \ge\ ma+\max_{s_{j,k}\ne0}(bj+ck).
+\end{equation}
+Choose the product action given by the two fibre scalings with weights $-bj-ck$ on $V_{m,j,k}$, using the natural lift to $L$. In the trivialization of this product over $\mathbb A^1$, a marked section with this weight acquires the factor $t^{-bj-ck}$. Thus the least exponent needed for extension is the maximum on the right of \eqref{eq:3.27}. Adding $-a$ times the central fibre to the polarization increases this entry by $ma$. Denote the resulting compactified product class, pulled back to a common resolution, by $A_0$.
+
+\textit{Step 4.} Pass to a smooth equivariant common resolution dominating $Y$ and the compactified product, unchanged away from $0$. We retain the notation for the pullbacks and write $A=H+\sum_E d_E E$ and $A_0=H+\sum_E d_E^0 E$ on this resolution. For any real $u$, the left side of \eqref{eq:3.27} is at most $u$ precisely when
+\[
+ \operatorname{div}(\nu^*s)+m\sum_E d_E E+uY_0\ge0
+\]
+over $0$, where the first term is the zero divisor of the pulled-back section of $mH$. This condition is unchanged by pullback, since effectivity can also be checked by pushing the divisor back down. Applying the same criterion to the product and using Step 3, we obtain
+\[
+ \max_E\frac{-\ord_E(\nu^*s)-md_E}{b_E}
+ \ \ge\ \max_E\frac{-\ord_E(\nu^*s)-md_E^0}{b_E}.
+\]
+
+We claim that $A_0-A\ge0$. First approximate $A$ by relatively ample rational divisors $A_j=H+\sum_E d_{E,j}E$ on the common resolution over $\PP^1$. Indeed, for the morphism to $X\times\PP^1$, subtract from a relatively ample divisor the pullback of its pushforward. The result is still ample for this morphism and is supported over $0$. Adding a sufficiently small positive multiple of it to $H$ gives a relatively ample class over $\PP^1$. Since $A$ is relatively nef, convex combinations with a positive proportion of this ample class are relatively ample. Openness now allows rational approximation of all vertical coefficients.
+
+Fix a central prime $E$. For each $j$, choose $m$ sufficiently divisible that $mA_j$ is relatively generated. Over $\mathbb A^1$ there is a section nonvanishing at the generic point of $E$. Since $A_j$ is the sum of the marked pullback and an invariant vertical divisor, its section module is graded by the action. At least one weight component $t^k s$ is still nonvanishing there. Hence
+\[
+ \ord_E(\nu^*s)+md_{E,j}+kb_E=0,\qquad \max_F\frac{-\ord_F(\nu^*s)-md_{F,j}}{b_F}=k.
+\]
+Replacing $d_{F,j}$ by $d_F$ changes the maximum by at most $m\max_F |d_F-d_{F,j}|/b_F$. The comparison of the two maxima therefore gives
+\[
+ \frac{-\ord_E(\nu^*s)-md_E^0}{b_E}\le k+m\max_F\frac{|d_F-d_{F,j}|}{b_F}.
+\]
+Subtracting $k$ and dividing by $m$ gives
+\[
+ \frac{d_{E,j}-d_E^0}{b_E}\le\max_F\frac{|d_F-d_{F,j}|}{b_F}\longrightarrow0.
+\]
+Thus $d_E^0\ge d_E$ for every $E$, as claimed.
+
+For the product, the leading weight formula is
+\[
+ -\frac{A_0^{n+1}}{(n+1)!}=\frac D2\int_P p\varphi\,dx\,dy=-\frac{A^{n+1}}{(n+1)!}.
+\]
+The first equality follows by summing the product entries in \eqref{eq:3.15} and using \cite[Proposition 3.12]{BHJ} for the integral action. Indeed, the increasing entry $bj+ck$ divided by $m$ equals $b(x+1)+c(y+1)/2$. Its limiting mean is the mean of this affine function against $p$. The translation contributes
+\[
+ -\frac{A_0^{n+1}-(A_0+aY_0)^{n+1}}{(n+1)!}=\frac{aV}{n!}=\frac{aD}2\int_P p\,dx\,dy.
+\]
+Now
+\[
+ 0=A_0^{n+1}-A^{n+1}=\sum_{j=0}^n(A_0-A)\cdot A_0^j A^{n-j}.
+\]
+Each term is nonnegative since both classes are relatively nef and the difference is effective and vertical. Thus $(A_0-A)\cdot A^n=0$. A central prime mapping onto a divisor of the ample model of $A$ has positive intersection with $A^n$, by relative ampleness on that model. Hence every component of $A_0-A$ is exceptional over it. On any curve contracted to that model, $A_0-A$ has nonnegative degree. The negativity lemma \cite[Lemma 3.39]{KM} gives $A_0-A\le0$. Therefore $A_0=A$.
+
+The two morphisms contract the same curves since both classes descend to relatively ample classes. On the normalization of their graph a positive-dimensional fibre of one projection would contain a curve on which the other projection is nonconstant. This contradicts equality of the pulled-back classes. The projections are finite birational onto normal spaces and hence are isomorphisms. The pullbacks of the polarizations agree on the common resolution. This gives equality of the numerical classes on the identified models by the projection formula. For marked real line bundles the same holds in the real Picard group by the choice in \eqref{eq:2.1} and injectivity of pullback under a proper birational morphism to a normal variety. The isomorphism is equivariant because it agrees with the marking over the punctured line. Undoing the common translation by a multiple of the central fibre preserves this identification.
+\end{proof}
+
+\subsection{Nonexistence of a cscK metric}
+\begin{proof}[Proof of Theorem~\ref{thm:1.1}]
+Propositions~\ref{thm:3.4} and~\ref{thm:3.7} give nonnegativity and show that equality forces the ample model to be a product. On a product the real class differs from the class given by a lift of the action only by a translation, since there is just one central component. Translation leaves \eqref{eq:1.1} unchanged. Reversing the product action negates the invariant by the weight formula \cite[Definition 3.3 and Proposition 3.12]{BHJ}, and both signs are nonnegative. Thus it vanishes.
+
+To prove (ii), we approximate the irrational slope by rational slopes. For $s\in\QQ\cap(0,1)$ let $f_s=(x-sy)_+$. Choose a positive integer $d$ clearing the denominator of $s$. In degree $m$ prescribe the entry
+\begin{equation}\label{eq:3.28}
+ dm f_s(x,y)=\max\{0,d(j-m)-ds(2k-m)\}\quad\text{on }V_{m,j,k}.
+\end{equation}
+These entries define a normal ample test configuration $(\X_s,\LL_s)$ equivariant for the fibre torus. Indeed, in the polynomial ring $R(X,L)[t,u]$ over the full section ring let an auxiliary $\CC^*$ act with weights $1,-1$ on $t,u$ and weight $-d(j-m)+ds(2k-m)$ on the block. Setting $u=1$ identifies the invariant ring with
+\[
+ \CC[t]\ \oplus\bigoplus_{m\ge1,\,j,k}t^{dm f_s(x,y)}V_{m,j,k}\,\CC[t].
+\]
+For a monomial $t^h u^q$ with coefficient in $V_{m,j,k}$, invariance requires $q=h-d(j-m)+ds(2k-m)$. Thus both exponents are nonnegative exactly when $h\ge dm f_s(x,y)$. The ring is normal and finitely generated by normality of the full section ring and finite generation of torus invariants. Inverting $t$ gives the trivial family. Relative Proj with the polarization from a divisible Veronese, divided by its degree, gives the asserted configuration. The relative Proj is normal since the invariant algebra is normal. Flatness follows from torsion-freeness over $\CC[t]$. In all sufficiently large divisible degrees the graded pieces agree with the section modules by the relative Proj theorem. The defining action covers multiplication on $t$ and keeps the marked sections constant away from $0$. Both fibre scalings preserve the ring and commute with the defining action. Modulo $t$, the class of $t^{dm f_s}s_{j,k}$ has central weight $-dm f_s$.
+
+For fixed $s$, the difference between the sum in \eqref{eq:3.22} for $\varphi=f_s$ and the two integral terms is $O(1)$ in absolute value. Indeed on each coordinate line the first derivative is piecewise smooth with uniformly bounded variation and at most one jump, giving an $O(h^2)$ error for the trapezoidal integral. In \eqref{eq:3.23} we thus have equality up to $O(m^{n-1})$ with $\varphi=f_s$. In particular, the normalized central weight has the expansion
+\begin{align*}
+ \frac{-dm\sum_{j,k}(\dim V_{m,j,k})f_s(x,y)}{m\,h^0(X,mL)}
+ &=-d\frac{\displaystyle\int_P pf_s\,dx\,dy+\frac1{2m}\left(\LP(f_s)+\Sb\int_P pf_s\,dx\,dy\right)+O(m^{-2})}{\displaystyle\left(1+\frac{\Sb}{2m}+O(m^{-2})\right)\int_P p\,dx\,dy}\\
+ &=-d\frac{\displaystyle\int_P pf_s\,dx\,dy}{\displaystyle\int_P p\,dx\,dy}-\frac d{2m}\frac{\LP(f_s)}{\displaystyle\int_P p\,dx\,dy}+O_d(m^{-2}).
+\end{align*}
+By \cite[Definition 3.3 and Proposition 3.12]{BHJ}, the invariant \eqref{eq:1.1} is $-2$ times the coefficient of $m^{-1}$. Hence
+\begin{equation}\label{eq:3.29}
+ \frac{\Fut(\X_s,\LL_s)}d=\frac{\LP(f_s)}{\int_P p\,dx\,dy}\longrightarrow0\qquad(s\to\lambda).
+\end{equation}
+
+Write $T=\Aut^\circ(X,L)$. An integral twist changes the entries divided by $m$, up to a constant, by an integral linear combination of $j/m=x+1$ and $k/m=(y+1)/2$. For a rational twist take a base change of degree $e$ clearing its denominators. The direct sum above is free over $\CC[t]$, and base change multiplies its displayed exponents by $e$. Thus it gives the same normal algebra with $d$ replaced by $ed$. Twisting changes only the action. Dividing the weights by $e$ gives the rational twist. After division by $d$ and omission of constants we thus obtain precisely the functions $f_s+\alpha x+\beta y$ with $\alpha,\beta\in\QQ$.
+
+By \cite[Proposition 3.12, Definition 7.6 and Lemma 7.7]{BHJ}, $J^{\mathrm{NA}}$ is the supremum of the support of the limiting central weight distribution minus its mean. For increasing entries this is the mean minus the minimum, since the limiting measure on $P$ is proportional to $p\,dx\,dy$ by \eqref{eq:3.15} and has full support. Its barycentre is the origin, so
+\begin{align}
+ \frac1d\inf_{\mu\in\operatorname{Hom}(\CC^*,T)\otimes\QQ}J^{\mathrm{NA}}(\X_{s,\mu},\LL_{s,\mu})
+ &=\inf_{\alpha,\beta\in\QQ}\left(\frac{\int_P pf_s\,dx\,dy}{\int_P p\,dx\,dy}-\min_P(f_s+\alpha x+\beta y)\right)\notag\\
+ &=\frac{\int_P pf_s\,dx\,dy}{\int_P p\,dx\,dy}\longrightarrow\frac{\int_P p(x-\lambda y)_+\,dx\,dy}{\int_P p\,dx\,dy}>0.\label{eq:3.30}
+\end{align}
+For every twist the minimum is at most the value zero at the origin. The untwisted function is nonnegative, so it attains this bound. The limiting integral is positive because $p>0$ and the limiting hinge is positive on an open set.
+
+The continued fraction convergents $s$ of $\lambda$, with denominators $d$, give a quantitative estimate. By Proposition~\ref{thm:3.2}, \eqref{eq:3.7}, \eqref{eq:3.10} and $0<|s-\lambda|<d^{-2}$, we have
+\begin{gather*}
+ 0<F(s)=(s-\lambda)^2\int_0^1(1-t)F''(\lambda+t(s-\lambda))\,dt\le Cd^{-4},\\
+ 0<\Fut(\X_s,\LL_s)\le Cd^{-3},\qquad \inf_\mu J^{\mathrm{NA}}(\X_{s,\mu},\LL_{s,\mu})\ge cd
+\end{gather*}
+for some $c>0$ and all large $d$, by \eqref{eq:3.29} and \eqref{eq:3.30}. If $c_1(L)$ contained a cscK metric, uniform stability modulo $T$ would give a constant $\delta>0$, independent of $s,d$, such that
+\[
+ \frac{\Fut(\X_s,\LL_s)}d\ \ge\ \frac\delta d\inf_{\mu\in\operatorname{Hom}(\CC^*,T)\otimes\QQ}J^{\mathrm{NA}}(\X_{s,\mu},\LL_{s,\mu}).
+\]
+We use only the necessity of uniform stability \cite[Theorems 4.2 and 4.3]{Hisamoto}, in the form of \cite[Definition 2.3 and Theorem A]{Trusiani}. Here $T$ is its own centre, and the common volume factor $V$ in the latter normalization cancels. By \eqref{eq:3.29} the left side tends to zero, whereas \eqref{eq:3.30} gives a strictly positive limit on the right. This contradiction proves (ii).
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{BC} S. Boucksom and H. Chen, \textit{Okounkov bodies of filtered linear series}, Compos. Math. \textbf{147} (2011), 1205--1229.
+
+\bibitem{BHJ} S. Boucksom, T. Hisamoto and M. Jonsson, \textit{Uniform K-stability, Duistermaat--Heckman measures and singularities of pairs}, Ann. Inst. Fourier (Grenoble) \textbf{67} (2017), 743--841.
+
+\bibitem{Hisamoto} T. Hisamoto, \href{https://doi.org/10.2996/kmj49307}{\textit{Uniform stability and coercivity for equivariant polarizations}}, Kodai Math. J. \textbf{49} (2026), 373--397. See also \href{https://arxiv.org/pdf/1610.07998v3}{arXiv:1610.07998v3}, Theorems 4.2 and 4.3.
+
+\bibitem{KM} J. Koll\'ar and S. Mori, \textit{Birational geometry of algebraic varieties}, Cambridge Tracts in Mathematics, vol.~134, Cambridge University Press, Cambridge, 1998.
+
+\bibitem{Liu} J. Liu, \textit{Disproof of the Yau--Tian--Donaldson conjecture}, preprint, \href{https://arxiv.org/abs/2608.19301v1}{arXiv:2608.19301v1} (2026).
+
+\bibitem{Sz} G. Sz\'ekelyhidi, \textit{Filtrations and test-configurations}, with an appendix by S. Boucksom, Math. Ann. \textbf{362} (2015), 451--484.
+
+\bibitem{TZ} G. Tian and K. Zhang, \textit{On the geometry of K-semistable manifolds}, preprint, \href{https://arxiv.org/abs/2612.01921v1}{arXiv:2612.01921v1} (2026).
+
+\bibitem{Trusiani} A. Trusiani, \textit{A solution to the Yau--Tian--Donaldson conjecture through special Fujita approximations}, with an appendix by S. Boucksom, preprint, \href{https://arxiv.org/abs/2605.30063v3}{arXiv:2605.30063v3} (2026).
+\end{thebibliography}
+\end{document}

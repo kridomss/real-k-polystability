@@ -1,0 +1,16 @@
+Limiting matrix (3.8)
+   [1, 1, 1, 1]
+   [11/120, -37/840, -1/2520, 11/120]
+   [43/1980, -197/13860, 53/13860, 43/1980]
+   [-1/4, 0, 0, 1/2]
+determinant = -16/24255
+weights = (19/24, 49/20, 189/80, 19/48)
+limiting density = 6*x**2 + 19*y**2/128 + 365/384
+scaled quadratic part = 15*x**2 + x*y/2 + 5*y**2/16
+limiting Hessian at the origin = 2381*u**2/720 + 2*v**2
+
+Finite systems (3.7), rounded for display
+N=10  weights = (1.647219652, 1.700241444, 2.213052569, -0.243938232)  p coefficient = 1.124797490
+N=100  weights = (0.865455183, 2.451932831, 2.342513508, 0.333206990)  p coefficient = 0.955605569
+N=1000  weights = (0.798977065, 2.450957558, 2.360431379, 0.389564991)  p coefficient = 0.950904933
+All exact checks passed.
