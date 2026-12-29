@@ -1,5 +1,8 @@
 # Real K-Polystability and Constant Scalar Curvature
 
+**This repository has been archived.**
+The code for this project has been migrated to the unified repository *kridomss/lean-playground*, under the *lean-playground/tree/main/eigensection-zeros* directory. This repository is retained only as a historical archive.
+
 *An irrational slope in a two-dimensional moment polytope*
 
 [Read the paper](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Guide to the Lean proofs](lean/README.md) · [Exact computations](computations/check_weights.py)
